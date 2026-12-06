@@ -1,0 +1,1 @@
+CREATE DATABASE fase2_sql;
